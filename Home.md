@@ -62,7 +62,7 @@ Response status code 200 OK
 }
 ```
 
-Response status code 401 BAD
+Response status code 404 BAD
 ```javascript
 {
     error: true,
@@ -90,7 +90,7 @@ Response status code 200 OK
 }
 ```
 
-Response status code 401 BAD
+Response status code 404 BAD
 ```javascript
 {
     error: true,
@@ -118,7 +118,7 @@ Response status code 200 OK
 }
 ```
 
-Response status code 401 BAD
+Response status code 404 BAD
 ```javascript
 {
     error: true,
@@ -147,7 +147,7 @@ Response status code 200 OK
 }
 ```
 
-Response status code 401 BAD
+Response status code 404 BAD
 ```javascript
 {
     error: true,
@@ -168,7 +168,7 @@ Response status code 200 OK
 }
 ```
 
-Response status code 401 BAD
+Response status code 404 BAD
 ```javascript
 {
     error: true,
