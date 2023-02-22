@@ -15,8 +15,7 @@ So, to check for error, you can simply check if the error attribute of the respo
 ## Authentication
 * /auth/login
 
-POST - Authenticates a user. Returns an access token that must be place in the header of every requests to all other endpoints. The key to be used is `X-Access-Token`.
-
+   - POST - Authenticates a user. Returns an access token that must be placed in the header of every requests to all other endpoints. The key to be used is `X-Access-Token`.
 body: `{email: string, password: string}`
 
 Response status code 200 OK
@@ -37,7 +36,7 @@ Response status code 401 BAD
 {
      error: true,
      message: <error_message>,
-     data: []'
+     data: []
 }
 ```
 
@@ -71,11 +70,9 @@ Response status code 401 BAD
     data: []
 }
 ```
-* /notes/new
+* /notes/all
 
-POST - Creates a new note
-
-body: `{title: string, content: string}`
+GET - Gets all notes
 
 Response status code 200 OK
 ```javascript
@@ -87,7 +84,8 @@ Response status code 200 OK
             title: string, 
             content: string,
             hash_code: string // Unique hash code for the note
-        }
+        },
+        // More note objects (if any)
     ]
 }
 ```
@@ -100,9 +98,9 @@ Response status code 401 BAD
     data: []
 }
 ```
-* /notes/all
+* /notes/<hash_code>
 
-GET - Fetches all notes
+GET - Gets the note with a hash code of `hash_code`
 
 Response status code 200 OK
 ```javascript
@@ -117,6 +115,56 @@ Response status code 200 OK
         },
         
     ]
+}
+```
+
+Response status code 401 BAD
+```javascript
+{
+    error: true,
+    message: <error_message>,
+    data: []
+}
+```
+
+PUT - Updates the note with a hash code of `hash_code`
+
+body: `{title: string, content: string}`
+
+Response status code 200 OK
+```javascript
+{
+    error: false,
+    message: 'success',
+    data: [
+        {
+            title: string, 
+            content: string,
+            hash_code: string // Unique hash code for the note
+        },
+        
+    ]
+}
+```
+
+Response status code 401 BAD
+```javascript
+{
+    error: true,
+    message: <error_message>,
+    data: []
+}
+```
+
+
+DELETE - Delete the note with a hash code of `hash_code`
+
+Response status code 200 OK
+```javascript
+{
+    error: false,
+    message: 'success',
+    data: []
 }
 ```
 
