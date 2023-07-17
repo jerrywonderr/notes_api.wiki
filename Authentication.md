@@ -1,4 +1,3 @@
-# Authentication
 ## Get an access token - */auth/login*
 > Authenticates a user. Returns an access token that must be placed in the header of every request to all other endpoints. The key to be used is `X-Access-Token`.
 - method - POST
