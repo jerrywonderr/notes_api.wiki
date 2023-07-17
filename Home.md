@@ -9,7 +9,6 @@ Here is a summary of actions that can be carried out on this API and their corre
     <tr>
       <th>NO</th>
       <th>Action</th>
-      <th>Endpoint</th>
       <th>Method</th>
       <th>Description</th>
   </tr>
@@ -17,43 +16,37 @@ Here is a summary of actions that can be carried out on this API and their corre
   <tbody>
     <tr>
       <td>1</td>
-      <td>Create a user</td>
-      <td>/auth/user/new</td>
+      <td><a href="https://github.com/jerrywonderr/notes_api/wiki/Authentication#create-an-account">Create an account</a></td>
       <td>POST</td>
       <td>This endpoint is responsible for creating a user account. This endpoint can be accessed without an access token, i.e., it doesn't require authentication. Alternatively, users can create accounts directly on the project's page.</td>
     </tr>
     <tr>
       <td>2</td>
-      <td>Get an access token</td>
-      <td>/auth/login</td>
+      <td><a href="https://github.com/jerrywonderr/notes_api/wiki/Authentication#get-an-access-token">Get an access token</a></td>
       <td>POST</td>
       <td>This endpoint returns the token that should be placed in the header of all requests sent to protected endpoints (this token must be sent with the key of X-Access-Token). It expects the user's email and password to verify the user's identity. It also doesn't require authentication.</td>
     </tr>
     <tr>
       <td>3</td>
-      <td>Create a note</td>
-      <td>/notes/new</td>
+      <td><a href="https://github.com/jerrywonderr/notes_api/wiki/Manage-Notes#create-a-note">Create a note</a></td>
       <td>POST</td>
       <td>This endpoint is responsible for creating a note.</td>
     </tr>
     <tr>
       <td>4</td>
-      <td>Get all notes</td>
-      <td>/notes/all</td>
+      <td><a href="https://github.com/jerrywonderr/notes_api/wiki/Manage-Notes#get-all-notes">Get all notes</a></td>
       <td>GET</td>
       <td>This endpoint fetches all notes owned by the auth user.</td>
     </tr>
     <tr>
       <td>5</td>
-      <td>Get a note</td>
-      <td>/notes/"hash_code"</td>
+      <td><a href="https://github.com/jerrywonderr/notes_api/wiki/Manage-Notes#find-note-by-hash_code">Get a note</a></td>
       <td>GET</td>
       <td>This endpoint finds and returns the note with the <code>id</code> of <code>hash_code</code> from the auth user's notes.</td>
     </tr>
     <tr>
       <td>6</td>
-      <td>Update a note</td>
-      <td>/notes/"hash_code"</td>
+      <td><a href="https://github.com/jerrywonderr/notes_api/wiki/Manage-Notes#update-note">Update a note</a></td>
       <td>PUT</td>
       <td>
         This endpoint updates the note with the <code>id</code> of <code>hash_code</code> from the auth user's notes.
@@ -61,8 +54,7 @@ Here is a summary of actions that can be carried out on this API and their corre
     </tr>
     <tr>
       <td>7</td>
-      <td>Delete a note</td>
-      <td>/notes/"hash_code"</td>
+      <td><a href="https://github.com/jerrywonderr/notes_api/wiki/Manage-Notes#delete-a-note">Delete a note</a></td>
       <td>DELETE</td>
       <td>This endpoint deletes the note with the <code>id</code> of <code>hash_code</code> from the auth user's notes.</td>
     </tr>
