@@ -1,4 +1,3 @@
-# Welcome to the notes_api wiki! 
 ## Introduction
 This is a simple API built on Node.js to help users create and manage notes. Basically, it's synonymous with an API-based backend of a note-taking application where users can create notes and perform basic CRUD operations on them. This API can be used for exactly that (or bent to fit your need), excusing the need to build out a full-fledged backend application to handle the notes.
 ## How to consume this API
