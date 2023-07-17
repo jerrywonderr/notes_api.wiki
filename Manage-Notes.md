@@ -1,3 +1,4 @@
+> NOTE: From this point onward, "ReturnType" refers to the type of the data prop in the response object.
 ## Create a note - */notes/new*
 > Creates a new note and returns the newly created note.
 - method - POST 
