@@ -2,7 +2,7 @@
 ## Step One - Create an account
 > This is only required for users without an account, If you have an account already, skip to step 2.
 
-To use this API, you need to [create an account](https://notesapi.cyclic.app/). Alternatively, you can do this programmatically (more info). Here is a sample implementation using JavaScript.
+To use this API, you need to [create an account](https://notesapi.cyclic.app/). Alternatively, you can do this programmatically ([details on the endpoint](https://github.com/jerrywonderr/notes_api/wiki/Authentication#create-an-account)). Here is a sample implementation using JavaScript.
 ```javascript
 const data = {
     email: "<your_email>",
@@ -29,7 +29,7 @@ const data = {
 
 ## Step Two - Request an access token
 
-Every endpoint exposed by this API requires an access token placed in the header of every request with the key of `X-Access-Token` (excluding the auth endpoints). Details on the endpoint for retrieving an access token can be found here. Here is a sample implementation of how to get an access token using JavaScript.
+Every endpoint exposed by this API requires an access token placed in the header of every request with the key of `X-Access-Token` (excluding the auth endpoints). Details on the endpoint for retrieving an access token can be found [here](https://github.com/jerrywonderr/notes_api/wiki/Authentication#get-an-access-token). Here is a sample implementation of how to get an access token using JavaScript.
 ```javascript
 const data = {
     email: "<your_email>",
